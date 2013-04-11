@@ -18,7 +18,20 @@ then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on
 $ VAGRANT_LOG=info vagrant up
 ````
 
+##Start/Stop
 
+Don't start the box in Virualbox, but instead, from within the kalastack codebase use the command line to spin up the stack:
+````bash
+vagrant up --no-provision
+````
+and log in via:
+````bash
+vagrant ssh 
+````
+and spin down the box with:
+````bash
+vagrant halt
+````
 ##Pantheon integration
 
 if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account.
