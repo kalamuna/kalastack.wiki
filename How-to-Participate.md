@@ -21,4 +21,4 @@ $ VAGRANT_LOG=info vagrant up
 
 ##Pantheon integration
 
-if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account. Be aware that every time you rebuild the box, a new SSH key will be generated.
+if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account.
