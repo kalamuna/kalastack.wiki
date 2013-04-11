@@ -33,4 +33,4 @@ $ vagrant halt
 ````
 ##Pantheon integration
 
-if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account.
+if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account. Kalabox [uses Vagrant to forward your native OS's SSH key](http://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html).
