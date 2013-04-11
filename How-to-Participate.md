@@ -5,12 +5,12 @@ _just a collection of loose notes at the momemnt_
 
 as outlined in the readme, you can build the kalabox with
 ````bash
-vagrant up kalabox --provision-with=shell,puppet_server
+$ vagrant up kalabox --provision-with=shell,puppet_server
 ````
 but if you run into problems, destroy the box
 
 ````bash
-vagrant destroy kalabox
+$ vagrant destroy kalabox
 ````
 then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on *nix with:
 
@@ -22,15 +22,15 @@ $ VAGRANT_LOG=info vagrant up
 
 Don't start the box in Virualbox, but instead, from within the kalastack codebase use the command line to spin up the stack:
 ````bash
-vagrant up --no-provision
+$ vagrant up --no-provision
 ````
 and log in via:
 ````bash
-vagrant ssh 
+$ vagrant ssh 
 ````
 and spin down the box with:
 ````bash
-vagrant halt
+$ vagrant halt
 ````
 ##Pantheon integration
 
