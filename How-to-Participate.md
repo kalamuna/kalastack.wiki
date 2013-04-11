@@ -1,5 +1,4 @@
-[more coming soon]
-_just a collection of loose notes at the momemnt_
+_just a collection of notes at the moment_
 
 ##Building
 
