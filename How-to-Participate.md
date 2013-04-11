@@ -3,7 +3,7 @@ _just a collection of loose notes at the momemnt_
 
 ##Building
 
-as outlined in the readme, you can build the kalabox with
+as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/2.x/README.md), you can build the kalabox with
 ````bash
 $ vagrant up kalabox --provision-with=shell,puppet_server
 ````
