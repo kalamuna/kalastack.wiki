@@ -16,6 +16,11 @@ then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on
 ````bash
 $ VAGRANT_LOG=info vagrant up
 ````
+and try to build the box from the local configuration, instead of calling the puppet server:
+````bash
+$ vagrant up kalabox --provision-with=shell,puppet
+````
+
 
 ##Start/Stop
 
