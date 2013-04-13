@@ -38,7 +38,16 @@ $ vagrant halt
 ````
 ##Pantheon integration
 
-if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account. Kalabox [uses Vagrant to forward your native OS's SSH key](http://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html).
+###.ssh key
+if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account. Kalabox will very soon [use Vagrant to forward your native OS's SSH key](http://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html), but for now you need to manually copy your ssh key into the box. You will need to redo this EVERY TIME you recreate the box (for now).
 
-
+Logged into your host machine shell:
+````bash
+$ cp -r ~/.ssh ~/kalabox/www/.ssh
+````
+Then, log into the box and copy the keys:
+````bash
+$ vagrant ssh
+$ cp -r /var/www/.ssh ~/.ssh
+````
 rename pantheon.aliases.drushrc.php to aliases.drushrc.php and put it in /kalabox/drush/
