@@ -50,4 +50,9 @@ Then, log into the box and copy the keys:
 $ vagrant ssh
 $ cp -r /var/www/.ssh ~/.ssh
 ````
-rename pantheon.aliases.drushrc.php to aliases.drushrc.php and put it in /kalabox/drush/
+
+###Pantheon Aliases
+download your aliases from within the Pantheon dashboard, then move and rename the alias file from pantheon.aliases.drushrc.php to aliases.drushrc.php and put it in /kalabox/drush/
+````
+$ mv pantheon.aliases.drushrc.php /kalabox/drush/aliases.drushrc.php
+````
