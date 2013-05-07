@@ -1,0 +1,1 @@
+![kalabox system architecture diagram](http://www.kalamuna.com/sites/default/files/kalabox-system-architecture.png)
