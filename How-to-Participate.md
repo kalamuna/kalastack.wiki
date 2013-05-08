@@ -51,8 +51,35 @@ $ vagrant ssh
 $ cp -r /var/www/.ssh ~/.ssh
 ````
 
-###Pantheon Aliases
-download your aliases from within the Pantheon dashboard, then move and rename the alias file from pantheon.aliases.drushrc.php to aliases.drushrc.php and put it in /kalabox/drush/
+
+
+##Contributing new code
+
+
+run latest installer
+Fork the github project and check it out locally.
+Add the original project as a remote. Here we call it "upstream".
+````bash
+$ git remote add upstream https://github.com/kalamuna/kalastack.git
 ````
-$ mv pantheon.aliases.drushrc.php /kalabox/drush/aliases.drushrc.php
+see [github documentation](https://help.github.com/articles/fork-a-repo) for more on this.
+pull down HEAD of 2.x branch from kalastack repo.
+````command-line
+$ git fetch upstream
+# Fetches any new changes from the original repository
+$ git merge upstream/master
+# Merges any changes fetched into your working files
 ````
+Issue a pull request.
+
+update the vagrant box with new, local puppet manifests:
+````bash
+$ vagrant up kalabox --provision-with=puppet
+````
+If your local change works, pull, commit it upstream  
+ssh into kalabox and run the puppet command, to pull your  from the manifests in the dev environment:
+````bash
+$ sudo puppet agent --verbose --test --pluginsync --server kalabox.kalamuna.com --environment prod
+````
+
+
