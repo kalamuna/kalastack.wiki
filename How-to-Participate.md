@@ -21,6 +21,11 @@ and try to build the box from the local configuration, instead of calling the pu
 $ vagrant up kalabox --provision-with=shell,puppet
 ````
 
+**NOTE** that rebuilding the box with the local or remote puppet configurations will generate a new .ssh key. So, either stash the existing key:
+````bash
+$ cp -r  /home/vagrant/.ssh /var/www/ssh.bak
+````
+or use the key [from your home directory](https://github.com/kalamuna/kalastack/wiki/_preview#ssh-key)
 
 ##Start/Stop
 
@@ -81,5 +86,4 @@ ssh into kalabox and run the puppet command, to pull your  from the manifests in
 ````bash
 $ sudo puppet agent --verbose --test --pluginsync --server kalabox.kalamuna.com --environment prod
 ````
-
 
