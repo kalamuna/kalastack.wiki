@@ -27,6 +27,14 @@ $ cp -r  /home/vagrant/.ssh /var/www/ssh.bak
 ````
 or use the key [from your home directory](https://github.com/kalamuna/kalastack/wiki/_preview#ssh-key)
 
+### Tips for Installing on Ubuntu Linux
+(Tested on 12.10)
+* Make sure you install Vagrant from vagrantup.com, not apt-get, so you get the required version: [http://downloads.vagrantup.com/tags/v1.1.2](http://downloads.vagrantup.com/tags/v1.1.2)
+* For NFS file sharing, install nfs-common:
+$ sudo apt-get install nfs-common
+* And nfs-kernel-server:
+$ sudo apt-get install nfs-kernel-server
+
 ##Start/Stop
 
 Don't start the box in Virualbox, but instead, from within the kalastack codebase use the command line to spin up the stack:
@@ -86,4 +94,3 @@ ssh into kalabox and run the puppet command, to pull your  from the manifests in
 ````bash
 $ sudo puppet agent --verbose --test --pluginsync --server kalabox.kalamuna.com --environment prod
 ````
-
