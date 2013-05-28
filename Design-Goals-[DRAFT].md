@@ -12,9 +12,12 @@ http://www.quora.com/Drupal-CMS/GetPantheon-vs-Omega8-vs-Acquia-pros-and-cons-of
   - Varnish
   - PHP-CGI
   - Apache
+  - Solr
+  - Memcache
 - Pantheon stack
   - PHP-FPM
   - nginx
+  - redis
 - Custom stack?
 - Development tools
   - Drush
