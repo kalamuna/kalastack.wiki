@@ -4,6 +4,7 @@
 ### Possible candidate software/OS support
 
 There is a great quora thread for discovering specs of different platform:
+
 http://www.quora.com/Drupal-CMS/GetPantheon-vs-Omega8-vs-Acquia-pros-and-cons-of-each
 
 - Acquia stack
