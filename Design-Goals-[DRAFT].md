@@ -1,0 +1,2 @@
+- multi-vendor support (Chef & Puppet)
+- feature parity; single set of acceptance tests using [test-kitchen](https://github.com/opscode/test-kitchen#readme)
