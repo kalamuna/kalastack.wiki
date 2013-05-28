@@ -3,6 +3,7 @@
 - Can be used to spin up local development environment, but also a proper cloud instance.
 - Structured to be decomposable. For instance, development tools can be deployed when local, but easily excluded when spinning up a "real" server.
 - Local development environment will be as close as possible to the cloud server, in particular with the hardened security measures of the cloud VM (ie. fail2ban, locking down root login, firewall rules, etc.)
+- Ease of extension without requiring a fork, perhaps some way to include this project in a project that wraps or inherits from it
 
 ### Possible candidate software/OS support
 
