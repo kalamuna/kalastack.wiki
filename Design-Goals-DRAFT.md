@@ -1,5 +1,8 @@
 - multi-vendor support (Chef & Puppet)
 - feature parity; single set of acceptance tests using [test-kitchen](https://github.com/opscode/test-kitchen#readme)
+- Can be used to spin up local development environment, but also a proper cloud instance.
+- Structured to be decomposable. For instance, development tools can be deployed when local, but easily excluded when spinning up a "real" server.
+- Local development environment will be as close as possible to the cloud server, in particular with the hardened security measures of the cloud VM (ie. fail2ban, locking down root login, firewall rules, etc.)
 
 ### Possible candidate software/OS support
 
