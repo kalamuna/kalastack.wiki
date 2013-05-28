@@ -21,6 +21,7 @@ http://www.quora.com/Drupal-CMS/GetPantheon-vs-Omega8-vs-Acquia-pros-and-cons-of
   - PHP-FPM
   - nginx
   - redis
+  - solr
 - Custom stack?
 - Development tools
   - Drush
@@ -29,6 +30,8 @@ http://www.quora.com/Drupal-CMS/GetPantheon-vs-Omega8-vs-Acquia-pros-and-cons-of
   - phpunit
   - xdebug
   - webgrind
+  - ability to add drush extensions
+  - ability to add vim extensions (hopefully via generic "your stuff" plugin mechanism)
 
 ### Projects of note
 
