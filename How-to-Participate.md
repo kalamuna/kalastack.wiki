@@ -98,3 +98,6 @@ ssh into kalabox and run the puppet command, to pull your  from the manifests in
 ````bash
 $ sudo puppet agent --verbose --test --pluginsync --server kalabox.kalamuna.com --environment prod
 ````
+### Huboard
+
+currently evaluating Huboard, an experimental agile board integration with github at: http://huboard.com/kalamuna/kalastack/board 
