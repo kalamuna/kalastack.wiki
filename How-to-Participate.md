@@ -8,12 +8,12 @@ You may be interested in the [Proviso](https://github.com/proviso/proviso/wiki/D
 
 as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/2.x/README.md), you can build the kalabox with
 ````bash
-$ vagrant up kalabox --provision-with=shell,puppet_server
+$ vagrant up --provision-with=puppet_server
 ````
 but if you run into problems, destroy the box
 
 ````bash
-$ vagrant destroy kalabox
+$ vagrant destroy
 ````
 then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on *nix with:
 
@@ -22,7 +22,7 @@ $ VAGRANT_LOG=info vagrant up
 ````
 and try to build the box from the local configuration, instead of calling the puppet server:
 ````bash
-$ vagrant up kalabox --provision-with=shell,puppet
+$ vagrant up --provision-with=puppet
 ````
 
 **NOTE** that rebuilding the box with the local or remote puppet configurations will generate a new .ssh key. So, either stash the existing key:
@@ -30,18 +30,6 @@ $ vagrant up kalabox --provision-with=shell,puppet
 $ cp -r  /home/vagrant/.ssh /var/www/ssh.bak
 ````
 or use the key [from your home directory](https://github.com/kalamuna/kalastack/wiki/_preview#ssh-key)
-
-### Tips for Installing on Ubuntu Linux
-(Tested on 12.10)
-* Make sure you install Vagrant from vagrantup.com, not apt-get, so you get the required version: [http://downloads.vagrantup.com/tags/v1.1.2](http://downloads.vagrantup.com/tags/v1.1.2)
-* For NFS file sharing, install nfs-common:
-````
-$ sudo apt-get install nfs-common
-````
-* And nfs-kernel-server:
-````
-$ sudo apt-get install nfs-kernel-server
-````
 
 ##Start/Stop
 
@@ -72,10 +60,7 @@ $ vagrant ssh
 $ cp -r /var/www/.ssh ~/.ssh
 ````
 
-
-
 ##Contributing new code
-
 
 run latest installer
 Fork the github project and check it out locally.
@@ -95,7 +80,7 @@ Issue a pull request.
 
 update the vagrant box with new, local puppet manifests:
 ````bash
-$ vagrant up kalabox --provision-with=puppet
+$ vagrant up --provision-with=puppet
 ````
 If your local change works, pull, commit it upstream  
 ssh into kalabox and run the puppet command, to pull your  from the manifests in the dev environment:
