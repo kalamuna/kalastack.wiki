@@ -8,6 +8,8 @@ You may be interested in the [Proviso](https://github.com/proviso/proviso/wiki/D
 
 as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/2.x/README.md), you can build the kalabox with
 ````bash
+$ vagrant plugin install vagrant-hostsupdater
+$ vagrant plugin install vagrant-vbguest # if you want to ensure guest addition parity
 $ vagrant up --provision-with=puppet_server
 ````
 but if you run into problems, destroy the box
