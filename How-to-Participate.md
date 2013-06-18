@@ -9,8 +9,8 @@ You may be interested in the [Proviso](https://github.com/proviso/proviso/wiki/D
 as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/2.x/README.md), you can build the kalabox with
 ````bash
 $ vagrant plugin install vagrant-hostsupdater
-$ vagrant plugin install vagrant-vbguest # if you want to ensure guest addition parity
-$ vagrant up --provision-with=puppet_server
+$ vagrant plugin install vagrant-vbguest
+$ vagrant up
 ````
 but if you run into problems, destroy the box
 
@@ -26,12 +26,6 @@ and try to build the box from the local configuration, instead of calling the pu
 ````bash
 $ vagrant up --provision-with=puppet
 ````
-
-**NOTE** that rebuilding the box with the local or remote puppet configurations will generate a new .ssh key. So, either stash the existing key:
-````bash
-$ cp -r  /home/vagrant/.ssh /var/www/ssh.bak
-````
-or use the key [from your home directory](https://github.com/kalamuna/kalastack/wiki/_preview#ssh-key)
 
 ##Start/Stop
 
@@ -50,17 +44,19 @@ $ vagrant halt
 ##Pantheon integration
 
 ###.ssh key
-if you want to test pantheon integration, you will need to make sure that your kalabox SSH key is associated with your account. Kalabox will very soon [use Vagrant to forward your native OS's SSH key](http://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html), but for now you need to manually copy your ssh key into the box. You will need to redo this EVERY TIME you recreate the box (for now).
+Kalastack will forward your host's SSH key into the box. This will let you connect to any Pantheon, github or other SSH services that you are currently connecting to on your host. 
+If you don't currently have a SSH key set up on your host you can generate one by running from the command line.
 
-Logged into your host machine shell:
-````bash
-$ cp -r ~/.ssh ~/kalabox/www/.ssh
-````
-Then, log into the box and copy the keys:
-````bash
-$ vagrant ssh
-$ cp -r /var/www/.ssh ~/.ssh
-````
+```bash
+$ ssh-keygen
+```
+
+Once this is done you will want to make sure you add your public key to whatever service you are attempting to SSH into. 
+You can view it for copy/paste by running the following on your host machine.
+
+```bash
+$ cat ~/.ssh/id_rsa.pub
+```
 
 ##Contributing new code
 
