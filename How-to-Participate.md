@@ -7,11 +7,11 @@ You may be interested in the [Proviso](https://github.com/proviso/proviso/wiki/D
 ##Building
 
 as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/2.x/README.md), you can build the kalabox with
-````bash
+```bash
 $ vagrant plugin install vagrant-hostsupdater
 $ vagrant plugin install vagrant-vbguest
 $ vagrant up
-````
+```
 but if you run into problems, destroy the box
 
 ````bash
