@@ -14,33 +14,33 @@ $ vagrant up
 ```
 but if you run into problems, destroy the box
 
-````bash
+```bash
 $ vagrant destroy
-````
+```
 then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on *nix with:
 
-````bash
+```bash
 $ VAGRANT_LOG=info vagrant up
-````
+```
 and try to build the box from the local configuration, instead of calling the puppet server:
-````bash
+```bash
 $ vagrant up --provision-with=puppet
-````
+```
 
 ##Start/Stop
 
 Don't start the box in Virualbox, but instead, from within the kalastack codebase use the command line to spin up the stack:
-````bash
+```bash
 $ vagrant up --no-provision
-````
+```
 and log in via:
-````bash
+```bash
 $ vagrant ssh 
-````
+```
 and spin down the box with:
-````bash
+```bash
 $ vagrant halt
-````
+```
 ##Pantheon integration
 
 ###.ssh key
@@ -63,28 +63,28 @@ $ cat ~/.ssh/id_rsa.pub
 run latest installer
 Fork the github project and check it out locally.
 Add the original project as a remote. Here we call it "upstream".
-````bash
+```bash
 $ git remote add upstream https://github.com/kalamuna/kalastack.git
-````
+```
 see [github documentation](https://help.github.com/articles/fork-a-repo) for more on this.
 pull down HEAD of 2.x branch from kalastack repo.
-````command-line
+```command-line
 $ git fetch upstream
 # Fetches any new changes from the original repository
 $ git merge upstream/master
 # Merges any changes fetched into your working files
-````
+```
 Issue a pull request.
 
 update the vagrant box with new, local puppet manifests:
-````bash
+```bash
 $ vagrant up --provision-with=puppet
-````
+```
 If your local change works, pull, commit it upstream  
 ssh into kalabox and run the puppet command, to pull your  from the manifests in the dev environment:
-````bash
+```bash
 $ sudo puppet agent --verbose --test --pluginsync --server kalabox.kalamuna.com --environment prod
-````
+```
 ### Huboard
 
 currently evaluating Huboard, an experimental agile board integration with github at: http://huboard.com/kalamuna/kalastack/board 
