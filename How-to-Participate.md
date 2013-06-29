@@ -54,8 +54,7 @@ You can view it for copy/paste by running the following on your host machine.
 $ cat ~/.ssh/id_rsa.pub
 ```
 
-##Contributing new code
-
+##Developing with Kalastack
 run latest installer
 Fork the github project and check it out locally.
 Add the original project as a remote. Here we call it "upstream".
@@ -70,15 +69,13 @@ $ git fetch upstream
 $ git merge upstream/master
 # Merges any changes fetched into your working files
 ```
-Issue a pull request.
 
-update the vagrant box with new, local puppet manifests:
+To test you changes update the vagrant box with new, local puppet manifests:
 ```bash
 $ export KALABOX_DEV=TRUE #this will tell vagrant to use the local files
 $ vagrant up
 ```
-If your local change works, pull, commit it upstream. When a new version of kalastack is
-released your changes should be in the puppet server. 
+If your local change works, pull, commit it upstream and issue a pull request. When a new version of kalastack is released your changes should be in the puppet server provided they were merged in.
 
 unset your KALABOX_DEV var to switch vagrant back to puppet server mode :
 ```bash
