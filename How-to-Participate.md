@@ -22,10 +22,6 @@ then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on
 ```bash
 $ VAGRANT_LOG=info vagrant up
 ```
-and try to build the box from the local configuration, instead of calling the puppet server:
-```bash
-$ vagrant up --provision-with=puppet
-```
 
 ##Start/Stop
 
@@ -78,12 +74,16 @@ Issue a pull request.
 
 update the vagrant box with new, local puppet manifests:
 ```bash
-$ vagrant up --provision-with=puppet
+$ export KALABOX_DEV=TRUE #this will tell vagrant to use the local files
+$ vagrant up
 ```
-If your local change works, pull, commit it upstream  
-ssh into kalabox and run the puppet command, to pull your  from the manifests in the dev environment:
+If your local change works, pull, commit it upstream. When a new version of kalastack is
+released your changes should be in the puppet server. 
+
+unset your KALABOX_DEV var to switch vagrant back to puppet server mode :
 ```bash
-$ sudo puppet agent --verbose --test --pluginsync --server kalabox.kalamuna.com --environment prod
+$ unset KALABOX_DEV
+$ vagrant up
 ```
 ### Huboard
 
