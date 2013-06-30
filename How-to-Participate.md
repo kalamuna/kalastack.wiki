@@ -27,7 +27,7 @@ $ VAGRANT_LOG=info vagrant up
 
 Don't start the box in Virualbox, but instead, from within the kalastack codebase use the command line to spin up the stack:
 ```bash
-$ vagrant up --no-provision
+$ vagrant up
 ```
 and log in via:
 ```bash
@@ -37,6 +37,20 @@ and spin down the box with:
 ```bash
 $ vagrant halt
 ```
+##Reprovisioning vs updating
+If you want to adjust your local configurations and test, and do not want to pull down and revert to the definitions provided by the puppet server, you must set an enviromental variable:
+```bash
+$ export KALABOX_DEV=TRUE
+$ vagrant up
+```
+And, to use the definitions provided upstream again:
+```bash
+$ unset KALABOX_DEV # only if previously exported
+$ vagrant up
+```
+
+
+
 ##Pantheon integration
 
 ###.ssh key
