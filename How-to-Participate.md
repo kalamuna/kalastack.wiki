@@ -27,7 +27,7 @@ $ VAGRANT_LOG=info vagrant up
 
 Don't start the box in Virualbox, but instead, from within the kalastack codebase use the command line to spin up the stack:
 ```bash
-$ vagrant up
+$ vagrant up --no-provision
 ```
 and log in via:
 ```bash
