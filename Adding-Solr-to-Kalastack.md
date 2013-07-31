@@ -1,53 +1,15 @@
 Currently, Kalastack does not come with Apache Solr installed by default, as it would add significantly extra to download even for those who don't use it. If you want to utilize Solr on your box, navigate to your Kalastack directory in the command prompt and follow these steps:
 
-###Updating an existing Kalastack to include Solr
-If you previously tried to build the box, just halt the box:
+###Installing Apache Solr
+Halt the box if its running:
 ```bash
 $ vagrant halt
 ```
-Uncomment "include solr" in manifests/site.pp
-```
-  # initialize bonus shit
-  include solr
-  include drush
-  include phpmyadmin
-  include webgrind
-```
-build the box with the new, local definition:
+Set the KALABOX_SOLR environmental variable on the command line and run vagrant up
 ```bash
-$ export KALABOX_DEV=TRUE
+$ export KALABOX_SOLR=TRUE
 $ vagrant up
-$ unset KALABOX_DEV
-```
-
-###Building for the first time
-Kalastack requires Vagrant 1.2.2 and VirtualBox 4.2.8 to be run correctly. Before you begin please download both.
-Once you have downloaded and installed both Vagrant and Virtual box, you can build out the complete stack:
-```bash
-$ cd ~/kalastack
-$ git clone git://github.com/kalamuna/kalastack.git ./
-$ vagrant box add kalabox http://files.vagrantup.com/precise64.box
-(or download and expand the latest 2.x tarball from https://github.com/kalamuna/kalastack/tags)
-$ vagrant plugin install vagrant-hostsupdater
-$ vagrant plugin install vagrant-vbguest
-$ vagrant up
-```
-
-Uncomment "include solr" in manifests/site.pp
-```
-  # initialize bonus shit
-  include solr
-  include drush
-  include phpmyadmin
-  include webgrind
-```
-
-build the box with local puppet definitions
-```bash
-$ export KALABOX_DEV=TRUE
-$ vagrant up
-$ unset KALABOX_DEV
-```
+$ unset KALABOX_SOLR
 
 ##Testing Solr
 To ssh into your server, from within ~/kalastack, issue:
