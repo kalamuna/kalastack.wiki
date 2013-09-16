@@ -10,6 +10,7 @@ Set the KALABOX_SOLR environmental variable on the command line and run vagrant 
 $ export KALABOX_SOLR=TRUE
 $ vagrant up
 $ unset KALABOX_SOLR
+```
 
 ##Testing Solr
 To ssh into your server, from within ~/kalastack, issue:
