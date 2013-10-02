@@ -9,7 +9,6 @@ You may be interested in the [Proviso](https://github.com/proviso/proviso/wiki/D
 as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/2.x/README.md), you can build the kalabox with
 ```bash
 $ vagrant plugin install vagrant-hostsupdater
-$ vagrant plugin install vagrant-vbguest
 $ vagrant up
 ```
 but if you run into problems, destroy the box
@@ -42,11 +41,7 @@ $ vagrant halt
 
 ###.ssh key
 Kalastack will forward your host's SSH key into the box. This will let you connect to any Pantheon, github or other SSH services that you are currently connecting to on your host. 
-If you don't currently have a SSH key set up on your host you can generate one by running from the command line.
-
-```bash
-$ ssh-keygen
-```
+If you don't currently have a SSH key set up on your host kalastack will generate one for you.
 
 Once this is done you will want to make sure you add your public key to whatever service you are attempting to SSH into. 
 You can view it for copy/paste by running the following on your host machine.
