@@ -8,7 +8,7 @@ $ vagrant halt
 Set the KALABOX_SOLR environmental variable on the command line and run vagrant up
 ```bash
 $ export KALABOX_SOLR=TRUE
-$ vagrant up
+$ vagrant up --provision
 $ unset KALABOX_SOLR
 ```
 
