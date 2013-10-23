@@ -40,7 +40,9 @@ $ vagrant halt
 ```
 and restart:
 ```bash
-$ vagrant reload
+$ vagrant reload # This is not recommended at this time you should probably do this instead:
+$ vagrant halt
+$ vagrant up
 ```
 
 ##Pantheon integration
