@@ -28,7 +28,8 @@ To use our local configuration, you will most likely need to disable the connect
 $ drush -y dis pantheon_apachesolr
 ```
 
-Now, we must set the server to use our localhost and enable it at /admin/config/search/search_api/
+Now, we must set the server to use our localhost and enable it at /admin/config/search/search_api/. It is also highly advisable on first run to clear out the contents of the search index by first clicking on its name, then the "Clear all indexed data" button.
+
 We find the index ID of the solr index (4 here, but the number may differ for you)
 ```bash
 $ drush search-api-status
