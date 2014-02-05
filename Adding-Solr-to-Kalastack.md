@@ -23,7 +23,7 @@ To get up and running on Pantheon integration, visit the github documentation.
 
 ##Pointing Drupal to your local solr search environment
 Kalabox provides us with a local solr instance. This is awesome. You'll initially need to set up your site to connect to this instance instead of Pantheon's.
-To use our local configuration, you may need to disable the connection to Patheon's solr instance for each solr-enabled site, though kalastack 2.x should turn this off for you when you pull the DB down.
+To use our local configuration, you will most likely need to disable the connection to Patheon's solr instance for each solr-enabled site, though kalastack 2.x should turn this off for you when you pull the DB down.
 ```bash
 $ drush -y dis pantheon_apachesolr
 ```
@@ -35,9 +35,9 @@ $ drush search-api-status
    Id  Index              % Complete  Indexed  Total
    4   my custom index    0%          0        1597
 ```
-now we re-index the site, specifying the solr index ID (4), and the number of items to index (2000)
+now we re-index the site, specifying the solr index ID (4), and the number of items to index (2000). We can also increase the batch size up from its default 10 to a more impressive count like 200:
 ```bash
-$ drush search-api-index 4 2000
+$ drush search-api-index 4 2000 200
 ```
 
 and verify our index status for completeness
