@@ -35,7 +35,7 @@ $ drush search-api-status
    Id  Index              % Complete  Indexed  Total
    4   my custom index    0%          0        1597
 ```
-now we re-index the site, specifying the solr index ID (4), and the number of items to index (2000). We can also increase the batch size up from its default 10 to a more impressive count like 200:
+now we re-index the site, specifying the solr index ID (4), and the number of items to index (2000). We can also increase the batch size up from its default (10) to a more impressive count (200):
 ```bash
 $ drush search-api-index 4 2000 200
 ```
