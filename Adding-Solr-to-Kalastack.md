@@ -28,7 +28,9 @@ To use our local configuration, you will most likely need to disable the connect
 $ drush -y dis pantheon_apachesolr
 ```
 
-Now, we must set the server to use our localhost and enable it at /admin/config/search/search_api/. It is also highly advisable on first run to clear out the contents of the search index by first clicking on its name, then the "Clear all indexed data" button.
+Now, we must set the server to use our localhost and enable it at /admin/config/search/search_api/. 
+
+On first run you should clear out the contents of the search index by first clicking on its name, then the "Clear all indexed data" button.
 
 We find the index ID of the solr index (4 here, but the number may differ for you)
 ```bash
@@ -47,3 +49,6 @@ $ drush search-api-status
    Id  Index              % Complete  Indexed  Total
    4   my custom index    100%         1597     1597
 ```
+
+Tomcat's implementation and the solr schema can be differ between environments.
+Whenever you pull a new database from upstream from Pantheon, you should repeat deleting the index, then re-indexing your site if your views leverage solr, or if you rely on search for the task at hand. 
