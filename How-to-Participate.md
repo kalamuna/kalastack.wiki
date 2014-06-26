@@ -10,6 +10,7 @@ You may also be interested in the [Terminatur](https://github.com/kalamuna/termi
 
 as outlined in the [readme](https://github.com/kalamuna/kalastack/blob/3.x/README.md), you can build the Kalastack with
 ```bash
+$ vagrant plugin uninstall vagrant-hostsupdater
 $ vagrant plugin install vagrant-hostsupdater
 $ vagrant up
 ```
@@ -47,9 +48,6 @@ $ vagrant up
 
 ##Pantheon integration
 
-###.ssh key
-Kalastack will forward your host's SSH key into the box. This will let you connect to any Pantheon, github or other SSH services that you are currently connecting to on your host. 
-
 If you don't know anything about SSH keys you are in luck! Kalastack now runs the [Terminatur](https://github.com/kalamuna/terminatur) which makes it really to set up and use SSH keys with Pantheon.
 Please consult the [Terminatur Documentation](https://github.com/kalamuna/terminatur) for instructions.
 
@@ -71,7 +69,6 @@ $ git merge upstream/master
 
 To test you changes update the vagrant box with new, local puppet manifests:
 ```bash
-$ export KALABOX_LOCAL=TRUE #this will tell vagrant to use the local files
 $ vagrant up
 ```
 If your local change works, pull, commit it upstream and issue a pull request. If your pull request is
@@ -80,13 +77,18 @@ merged into the repo you can try out the development version of Kalastack:
 $ export KALABOX_DEV=TRUE #this will tell vagrant to pull HEAD
 $ vagrant up
 ```
+If you are having problems and want to send error reports to our remote Foreman you can do. This will pull from the latest dev of Kalastack.
+```bash
+$ export KALABOX_REMOTE=TRUE #this will tell vagrant to send reports to the puppet master
+$ vagrant up
+```
 
 When a new version of Kalastack is released your changes should be in the puppet server provided they were merged in.
 
-unset your KALABOX_LOCAL or KALABOX_DEV var to switch vagrant back to puppet server mode :
+unset your KALABOX_REMOTE or KALABOX_DEV var to switch vagrant back to puppet server mode :
 ```bash
 $ unset KALABOX_DEV
-$ unset KALABOX_LOCAL
+$ unset KALABOX_REMOTE
 $ vagrant up
 ```
 ### Huboard
