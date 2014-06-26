@@ -74,7 +74,7 @@ $ vagrant up
 If your local change works, pull, commit it upstream and issue a pull request. If your pull request is
 merged into the repo you can try out the development version of Kalastack:
 ```bash
-$ export KALABOX_DEV=TRUE #this will tell vagrant to pull HEAD
+$ export KALABOX_REMOTE=TRUE #this will tell vagrant to pull HEAD
 $ vagrant up
 ```
 If you are having problems and want to send error reports to our remote Foreman you can do. This will pull from the latest dev of Kalastack.
@@ -85,9 +85,8 @@ $ vagrant up
 
 When a new version of Kalastack is released your changes should be in the puppet server provided they were merged in.
 
-unset your KALABOX_REMOTE or KALABOX_DEV var to switch vagrant back to puppet server mode :
+unset your KALABOX_REMOTE or var to switch vagrant back to puppet server mode :
 ```bash
-$ unset KALABOX_DEV
 $ unset KALABOX_REMOTE
 $ vagrant up
 ```
