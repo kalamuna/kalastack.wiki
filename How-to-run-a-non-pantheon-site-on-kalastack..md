@@ -20,4 +20,5 @@ Don't forget to update your settings.php file following the example of a test si
 ## Update your hosts file
 Don't forget to edit `/etc/hosts` on your host machine.
 
-## go to http://your_url.kala/ and voila
+## Check out your awesome vagrant based local dev site
+Go to http://your_url.kala/ and voila
