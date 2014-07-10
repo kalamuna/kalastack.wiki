@@ -7,9 +7,10 @@ use vagrant to ssh into your vm and configure nginx to serve your site.
 
 I kept looking in  `/etc/nginx/sites-available/` but kalastack site virtual server files should be put in `/etc/kalastack/vhosts/sites-available/` Copy an existing one and modify it appropriately. If there is no existing one use terminatur to create terminatur-newsite to create a test site and use that config as a template
 
+## Restart nginx
+`nginx -s reload`
+
 ## Import your database
 Import your database using phymyadmin at http://php.kala/.
 
 _if you run into issues with upload size, edit_ `/etc/nginx/sites-available/phpmyadmin`
-
-
