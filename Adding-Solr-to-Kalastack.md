@@ -29,7 +29,6 @@ Every time you pull a database down from Pantheon, you will need to disable the 
 ```bash
 $ drush -y dis pantheon_apachesolr
 ```
-On first run, you may need to post the solr schema to the server.
 
 ###Rebuilding the solr index
 Every time you pull a fresh database down, you will want to clear out the contents of your local index and re-index it. 
