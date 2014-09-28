@@ -24,6 +24,9 @@ and then play around
 $ node -v
 $ npm -v
 $ grunt -v
+$ ruby -v
+$ gem -v
+$ compass -v
 ```
 
 You've got things!
