@@ -35,11 +35,11 @@ Now your stack is almost there, i would then run these:
 <code>$ drush pauth</code><br>
 <code>$ drush ta</code><br>
 
-Now lets get xdebug working right with Ubuntu based configs, copy and replace the text in each .ini with the text below:
+Now lets get xdebug working right with Ubuntu based configs, copy and replace the text in each .ini with the text below:<br>
 <code>$ sudo nano /etc/php5/fpm/conf.d/xdebug.ini</code><br>
 <code>$ sudo nano /etc/php5/cli/conf.d/xdebug.ini</code><br>
  
-Replace each .ini with:
+Replace each .ini with:<br>
 <code>zend_extension=/usr/lib/php5/20090626/xdebug.so</code><br>
 <code>xdebug.remote_enable=On</code><br>
 <code>xdebug.remote_host=host.kala</code><br>
@@ -65,11 +65,11 @@ You have 2 routes with your old databases, depending on how quickly you need to 
 
 ## Using your Old Databases.
 
-In your old broken kalastack, you can grab the dbs you need like this:
-1. drush sql-dump > /var/www/dbname.sql
-2. Rinse and repeat for as many as you would like
-3. Then in your new stack, go to http://php.kala and recreate the databases by clicking the database tab, then add your databases like sitename_kala
-4. go to your stack and in your instance run drush sql-cli < /var/www/dbname.sql
+In your old broken kalastack, you can grab the dbs you need like this:<br>
+1. drush sql-dump > /var/www/dbname.sql<br>
+2. Rinse and repeat for as many as you would like<br>
+3. Then in your new stack, go to http://php.kala and recreate the databases by clicking the database tab, then add your databases like sitename_kala<br>
+4. go to your stack and in your instance run drush sql-cli < /var/www/dbname.sql<br>
 
 ## Using Pantheon
 go into each of your instances and run drush pulldata sitename.dev
