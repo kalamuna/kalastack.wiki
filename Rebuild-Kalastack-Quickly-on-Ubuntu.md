@@ -1,4 +1,4 @@
-Sometimes it happens where your stack just doesn't work right anymore.  Weird glitchy errors happen and it is better to just start over the fight it.  Do not fret, with this method all you need to do is re-download your Databases.  See Database section at bottom as well regarding the DBs.  Just follow these steps and you will be back up and running within an hour.
+Sometimes it happens where your stack just doesn't work right anymore.  Weird glitchy errors happen and it is better to just start over then fight it.  Do not fret, with this method all you need to do is re-download your Databases.  See Database section at bottom as well regarding the DBs.  Just follow these steps and you will be back up and running within an hour.
 Step-by-step guide
 In your broken / glitchy Kalastack
 vagrant ssh into your soon to be ex Kalastack (if you still can, which you should)
