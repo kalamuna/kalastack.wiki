@@ -10,47 +10,47 @@ Run these commands
 exit and vagrant halt your soon to be ex-kalastack
 Then run these commands:
 
-`$ cd ~/
-$ git clone https://github.com/kalamuna/kalastack.git kalastack-new
-$ cd kalastack-new
-$ vagrant plugin install vagrant-hostsupdater
-$ vagrant up
-$ vagrant ssh`
+<code>$ cd ~/</code><br>
+<code>$ git clone https://github.com/kalamuna/kalastack.git kalastack-new</code><br>
+<code>$ cd kalastack-new</code><br>
+<code>$ vagrant plugin install vagrant-hostsupdater</code><br>
+<code>$ vagrant up</code><br>
+<code>$ vagrant ssh</code><br>
 
 Now inside your new shiny kalastack run these commands:
-`$ sudo rm -rf /etc/drush`
-`$ sudo rm -rf /etc/kalastack`
-`$ mv /var/www/drush /etc`
-`$ mv /var/www/kalastack /etc`
-`$ chown -R vagrant:vagrant /etc/drush`
-`$ chown -R vagrant:vagrant /etc/kalastack`
-`$ chmod -R 777 /etc/drush`
-`$ chmod -R 777 /etc/kalastack`
+<code>$ sudo rm -rf /etc/drush</code><br>
+<code>$ sudo rm -rf /etc/kalastack</code><br>
+<code>$ mv /var/www/drush /etc</code><br>
+<code>$ mv /var/www/kalastack /etc</code><br>
+<code>$ chown -R vagrant:vagrant /etc/drush</code><br>
+<code>$ chown -R vagrant:vagrant /etc/kalastack</code><br>
+<code>$ chmod -R 777 /etc/drush</code><br>
+<code>$ chmod -R 777 /etc/kalastack</code><br>
 
 Now your stack is almost there, i would then run these:
-`$ git config --global user.name "Your Name"`
-`$ git config --global user.email youremail@example.com`
-`$ drush pauth`
-`$ drush ta`
+<code>$ git config --global user.name "Your Name"</code><br>
+<code>$ git config --global user.email youremail@example.com</code><br>
+<code>$ drush pauth</code><br>
+<code>$ drush ta</code><br>
 
 Now lets get xdebug working right with Ubuntu based configs, copy and replace the text in each .ini with the text below:
-`$ sudo nano /etc/php5/fpm/conf.d/xdebug.ini`
-`$ sudo nano /etc/php5/cli/conf.d/xdebug.ini`
+<code>$ sudo nano /etc/php5/fpm/conf.d/xdebug.ini</code><br>
+<code>$ sudo nano /etc/php5/cli/conf.d/xdebug.ini</code><br>
  
 Replace each .ini with:
-zend_extension=/usr/lib/php5/20090626/xdebug.so
-xdebug.remote_enable=On
-xdebug.remote_host=host.kala
-xdebug.remote_port=9001
-xdebug.remote_handler=dbgp
-xdebug.remote_mode = req
-xdebug.remote_log = "/var/log/xdebug.log"
-xdebug.remote_autostart = 1
+<code>zend_extension=/usr/lib/php5/20090626/xdebug.so</code><br>
+<code>xdebug.remote_enable=On</code><br>
+<code>xdebug.remote_host=host.kala</code><br>
+<code>xdebug.remote_port=9001</code><br>
+<code>xdebug.remote_handler=dbgp</code><br>
+<code>xdebug.remote_mode = req</code><br>
+<code>xdebug.remote_log = "/var/log/xdebug.log"</code><br>
+<code>xdebug.remote_autostart = 1</code><br>
 
 I would check your /usr/lib/php5/ folder to make sure the number folder is correct where the xdebug.so for your stack
 
-Re-install Grunt with this article HERE
-Re-install Ruby / Compass with this article HERE
+Re-install Grunt with this article [HERE](https://kalamuna.atlassian.net/wiki/display/KALA/Install+Grunt+on+Ubuntu)
+Re-install Ruby / Compass with this article [HERE](https://kalamuna.atlassian.net/wiki/pages/viewpage.action?pageId=23134210)
 That's it, you are back up and running.  All that is left to do is re-grab your databases for your instances.  See the Database section below for your method of preference.  You can keep your old VM Kalastack around if you need to go back in for some reason.  I usually keep mine for about a week then destroy it.
 
 DATABASES
