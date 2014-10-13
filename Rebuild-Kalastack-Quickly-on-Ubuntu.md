@@ -51,15 +51,15 @@ $ sudo nano /etc/php5/fpm/conf.d/xdebug.ini
 $ sudo nano /etc/php5/cli/conf.d/xdebug.ini
 ```
  
-Replace each .ini with:
-zend_extension=/usr/lib/php5/20090626/xdebug.so
-xdebug.remote_enable=On
-xdebug.remote_host=host.kala
-xdebug.remote_port=9001
-xdebug.remote_handler=dbgp
-xdebug.remote_mode = req
-xdebug.remote_log = "/var/log/xdebug.log"
-xdebug.remote_autostart = 1
+Replace each .ini with:<br>
+zend_extension=/usr/lib/php5/20090626/xdebug.so<br>
+xdebug.remote_enable=On<br>
+xdebug.remote_host=host.kala<br>
+xdebug.remote_port=9001<br>
+xdebug.remote_handler=dbgp<br>
+xdebug.remote_mode = req<br>
+xdebug.remote_log = "/var/log/xdebug.log"<br>
+xdebug.remote_autostart = 1<br>
 
 _Note: I would check your /usr/lib/php5/ folder to make sure the number folder is correct where the xdebug.so for your stack_
 
