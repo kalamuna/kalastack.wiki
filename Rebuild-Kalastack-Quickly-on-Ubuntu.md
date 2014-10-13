@@ -3,17 +3,19 @@ Step-by-step guide
 In your broken / glitchy Kalastack
 vagrant ssh into your soon to be ex Kalastack (if you still can, which you should)
 Run these commands
+
 `$ cp -rf /etc/drush/ /var/www
 $ cp -rf /etc/kalastack/ /var/www`
 
 exit and vagrant halt your soon to be ex-kalastack
 Then run these commands:
-`$ cd ~/`
-`$ git clone https://github.com/kalamuna/kalastack.git kalastack-new`
-`$ cd kalastack-new`
-`$ vagrant plugin install vagrant-hostsupdater`
-`$ vagrant up`
-`$ vagrant ssh`
+
+`$ cd ~/
+$ git clone https://github.com/kalamuna/kalastack.git kalastack-new
+$ cd kalastack-new
+$ vagrant plugin install vagrant-hostsupdater
+$ vagrant up
+$ vagrant ssh`
 
 Now inside your new shiny kalastack run these commands:
 `$ sudo rm -rf /etc/drush`
