@@ -33,24 +33,21 @@ git clone git@github.com:kalamuna/playbox.git playbox
 
 You will want to replace git@github.com:kalamuna/playbox.git with your repo. 
 
-Using the NFS share, place your files in `/var/www/` e.g. `/var/www/my-drupal-site`
-## Create new nginx Virtual Server configuration
-use vagrant to ssh into your vm and configure nginx to serve your site.
+**Using NFS shares**
 
-I kept looking in  `/etc/nginx/sites-available/` but kalastack site virtual server files should be put in `/etc/kalastack/vhosts/sites-available/` Copy an existing one and modify it appropriately. If there is no existing one use terminatur to create terminatur-newsite to create a test site and use that config as a template
-
-## Restart nginx
-`sudo nginx -s reload`
+Kalastack shares code on your host, usually at `$HOME/kalabox/www` which is usually `~/kalabox/www` on a Mac. If you don't plan on using version control you can directly put your code in here. You will likely want to remove the files that are already there first.
 
 ## Import your database
-Import your database using phymyadmin at http://php.kala/.
+
+You will want to grab a SQL dump of your database such as [this one(http://files.kalamuna.com/playbox_database.sql.gz)and import it into your MySQL database. This is easily done through the phymyadmin GUI by going to http://php.kala. You will see a database called `playbox_kala`. You will want to remove everything in it but **take care not to delete the actual database**. You can then do an import with your archive using the tab of the same name. 
 
 _if you run into issues with upload size, edit_ `/etc/nginx/sites-available/phpmyadmin`
 
-Don't forget to update your settings.php file following the example of a test site that you created using terminatur-newsite.
+## Import your static files
 
-## Update your hosts file
-Don't forget to edit `/etc/hosts` on your host machine.
+Download an archive of the files of your `sites/default/files` directory such as this [one](http://files.kalamuna.com/playbox_files.tar.gz).
+
+Extract that archive into your NFS share on your host machine at $HOME/kalabox/www/playbox/sites/default/files.
 
 ## Check out your awesome vagrant based local dev site
-Go to http://your_url.kala/ and voila
+Go to http://playbox.kala/ and voila
