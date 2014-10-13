@@ -4,10 +4,13 @@ In your broken / glitchy Kalastack
 vagrant ssh into your soon to be ex Kalastack (if you still can, which you should)
 Run these commands
 
-<code>$ cp -rf /etc/drush/ /var/www</code><br>
-<code>$ cp -rf /etc/kalastack/ /var/www</code>
+```bash
+$ cp -rf /etc/drush/ /var/www
+$ cp -rf /etc/kalastack/ /var/www
+```
 
 exit and vagrant halt your soon to be ex-kalastack
+
 Then run these commands:
 
 <code>$ cd ~/</code><br>
