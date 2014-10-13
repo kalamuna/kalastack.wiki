@@ -19,7 +19,7 @@ This will set up your `vhosts` and `db` credentials but you will still need to g
 
 On Kalabox this all is also achieved by using the GREEN add icon on the dashboard.
 
-## Place files
+## Import code
 
 **Using Git**
 
