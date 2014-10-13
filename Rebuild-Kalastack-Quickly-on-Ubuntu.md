@@ -49,23 +49,31 @@ Replace each .ini with:
 <code>xdebug.remote_log = "/var/log/xdebug.log"</code><br>
 <code>xdebug.remote_autostart = 1</code><br>
 
-I would check your /usr/lib/php5/ folder to make sure the number folder is correct where the xdebug.so for your stack
+_Note: I would check your /usr/lib/php5/ folder to make sure the number folder is correct where the xdebug.so for your stack_
+
 
 Re-install Grunt with this article [HERE](https://kalamuna.atlassian.net/wiki/display/KALA/Install+Grunt+on+Ubuntu)
+
 Re-install Ruby / Compass with this article [HERE](https://kalamuna.atlassian.net/wiki/pages/viewpage.action?pageId=23134210)
+
 That's it, you are back up and running.  All that is left to do is re-grab your databases for your instances.  See the Database section below for your method of preference.  You can keep your old VM Kalastack around if you need to go back in for some reason.  I usually keep mine for about a week then destroy it.
 
-DATABASES
-You have 2 routes with your old databases, depending on how quickly you need to get up and running.  I personally prefer just to grab them again from Pantheon.  Here are the 2 ways of doing this.
-Using your Old Databases.
-In your old broken kalastack, you can grab the dbs you need like this:
-drush sql-dump > /var/www/dbname.sql
-Rinse and repeat for as many as you would like
-Then in your new stack, go to http://php.kala and recreate the databases by clicking the database tab, then add your databases like sitename_kala
-go to your stack and in your instance run drush sql-cli < /var/www/dbname.sql
 
-Using Pantheon
+# DATABASES
+
+You have 2 routes with your old databases, depending on how quickly you need to get up and running.  I personally prefer just to grab them again from Pantheon.  Here are the 2 ways of doing this.
+
+## Using your Old Databases.
+
+In your old broken kalastack, you can grab the dbs you need like this:
+1. drush sql-dump > /var/www/dbname.sql
+2. Rinse and repeat for as many as you would like
+3. Then in your new stack, go to http://php.kala and recreate the databases by clicking the database tab, then add your databases like sitename_kala
+4. go to your stack and in your instance run drush sql-cli < /var/www/dbname.sql
+
+## Using Pantheon
 go into each of your instances and run drush pulldata sitename.dev
+
 This takes a little longer, then the above method.
 
 
