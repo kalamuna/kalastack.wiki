@@ -51,7 +51,7 @@ $ sudo nano /etc/php5/fpm/conf.d/xdebug.ini
 $ sudo nano /etc/php5/cli/conf.d/xdebug.ini
 ```
  
-Replace each .ini with:<br>
+Replace each .ini with:
 zend_extension=/usr/lib/php5/20090626/xdebug.so
 xdebug.remote_enable=On
 xdebug.remote_host=host.kala
