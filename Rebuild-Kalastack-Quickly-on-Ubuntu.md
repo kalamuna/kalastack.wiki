@@ -18,6 +18,7 @@ Then run these commands:
 <code>$ vagrant ssh</code><br>
 
 Now inside your new shiny kalastack run these commands:
+
 <code>$ sudo rm -rf /etc/drush</code><br>
 <code>$ sudo rm -rf /etc/kalastack</code><br>
 <code>$ mv /var/www/drush /etc</code><br>
@@ -28,6 +29,7 @@ Now inside your new shiny kalastack run these commands:
 <code>$ chmod -R 777 /etc/kalastack</code><br>
 
 Now your stack is almost there, i would then run these:
+
 <code>$ git config --global user.name "Your Name"</code><br>
 <code>$ git config --global user.email youremail@example.com</code><br>
 <code>$ drush pauth</code><br>
