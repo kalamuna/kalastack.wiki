@@ -69,7 +69,7 @@ Re-install Grunt with this article [HERE](https://kalamuna.atlassian.net/wiki/di
 
 Re-install Ruby / Compass with this article [HERE](https://kalamuna.atlassian.net/wiki/pages/viewpage.action?pageId=23134210)
 
-## OR
+### OR
 
 Read [THIS](https://github.com/kalamuna/kalastack/wiki/Adding-front-end-tooling) to install it all at once
 
