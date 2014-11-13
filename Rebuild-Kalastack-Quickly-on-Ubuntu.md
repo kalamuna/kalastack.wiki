@@ -63,12 +63,14 @@ xdebug.remote_autostart = 1<br>
 
 _Note: I would check your /usr/lib/php5/ folder to make sure the number folder is correct where the xdebug.so for your stack_
 
-Now, you can either install front end tools in two ways, manually (if you dont want them all) as below: 
+Now, you can either install front end tools in two ways, manually (if you dont want them all) as below:
+ 
 Re-install Grunt with this article [HERE](https://kalamuna.atlassian.net/wiki/display/KALA/Install+Grunt+on+Ubuntu)
 
 Re-install Ruby / Compass with this article [HERE](https://kalamuna.atlassian.net/wiki/pages/viewpage.action?pageId=23134210)
 
-OR
+## OR
+
 Read [THIS](https://github.com/kalamuna/kalastack/wiki/Adding-front-end-tooling) to install it all at once
 
 That's it, you are back up and running.  All that is left to do is re-grab your databases for your instances.  See the Database section below for your method of preference.  You can keep your old VM Kalastack around if you need to go back in for some reason.  I usually keep mine for about a week then destroy it.
