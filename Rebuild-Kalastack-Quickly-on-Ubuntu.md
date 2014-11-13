@@ -69,8 +69,7 @@ Re-install Grunt with this article [HERE](https://kalamuna.atlassian.net/wiki/di
 Re-install Ruby / Compass with this article [HERE](https://kalamuna.atlassian.net/wiki/pages/viewpage.action?pageId=23134210)
 
 OR
-Read [THIS] to install it all at once
-(https://github.com/kalamuna/kalastack/wiki/Adding-front-end-tooling)
+Read [THIS](https://github.com/kalamuna/kalastack/wiki/Adding-front-end-tooling) to install it all at once
 
 That's it, you are back up and running.  All that is left to do is re-grab your databases for your instances.  See the Database section below for your method of preference.  You can keep your old VM Kalastack around if you need to go back in for some reason.  I usually keep mine for about a week then destroy it.
 
