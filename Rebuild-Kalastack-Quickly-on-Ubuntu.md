@@ -27,12 +27,12 @@ Now inside your new shiny kalastack run these commands:
 ```bash
 $ sudo rm -rf /etc/drush
 $ sudo rm -rf /etc/kalastack
-$ mv /var/www/drush /etc
-$ mv /var/www/kalastack /etc
-$ chown -R vagrant:vagrant /etc/drush
-$ chown -R vagrant:vagrant /etc/kalastack
-$ chmod -R 777 /etc/drush
-$ chmod -R 777 /etc/kalastack
+$ sudo mv /var/www/drush /etc
+$ sudo mv /var/www/kalastack /etc
+$ sudo chown -R vagrant:vagrant /etc/drush
+$ sudo chown -R vagrant:vagrant /etc/kalastack
+$ sudo chmod -R 777 /etc/drush
+$ sudo chmod -R 777 /etc/kalastack
 ```
 
 Now your stack is almost there, i would then run these:
@@ -63,15 +63,16 @@ xdebug.remote_autostart = 1<br>
 
 _Note: I would check your /usr/lib/php5/ folder to make sure the number folder is correct where the xdebug.so for your stack_
 
-Now, you can either install front end tools in two ways, manually (if you dont want them all) as below:
+Now, you can either install front end tools in two ways, automatically or manually (if you dont want them all) as below:
  
+Read [THIS](https://github.com/kalamuna/kalastack/wiki/Adding-front-end-tooling) to install it all at once
+
+### OR
+
 Re-install Grunt with this article [HERE](https://kalamuna.atlassian.net/wiki/display/KALA/Install+Grunt+on+Ubuntu)
 
 Re-install Ruby / Compass with this article [HERE](https://kalamuna.atlassian.net/wiki/pages/viewpage.action?pageId=23134210)
 
-### OR
-
-Read [THIS](https://github.com/kalamuna/kalastack/wiki/Adding-front-end-tooling) to install it all at once
 
 That's it, you are back up and running.  All that is left to do is re-grab your databases for your instances.  See the Database section below for your method of preference.  You can keep your old VM Kalastack around if you need to go back in for some reason.  I usually keep mine for about a week then destroy it.
 
