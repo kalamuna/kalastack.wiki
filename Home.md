@@ -1,4 +1,4 @@
-![Kalmuna Logo](images/kalastack_normal.png)
+![](images/kalastack_normal.png)
 
 Welcome to the kalastack wiki!
 
