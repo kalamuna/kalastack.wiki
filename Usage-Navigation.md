@@ -5,5 +5,5 @@ you are working on.
 
 | Files         | Host               | Box           |
 |---------------|--------------------|---------------|
-| Vagrant Files | ~/kalastack/       | ~/vagrant/    |
+| Vagrant Files | ~/kalastack/       | /vagrant/     |
 | Website Files | ~/kalabox/www/SITE | /var/www/SITE |
