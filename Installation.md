@@ -55,41 +55,4 @@ Please contact us on whether this works or doesn't.
 
 ## Post Install Checks
 
-### YOUR FILES
-
-Kalastack uses NFS file sharing. You can access your server webroot at 
-~/kalabox/www on your host machine. 
-This way you can use your local IDE to edit files on your server.
-
-### Start Kalastack
-
-Don't start the box in Virualbox, but instead, from within the kalastack codebase 
-use the command line to spin up the stack:
-```bash
-$ vagrant up
-```
-
-### Access your webserver
-
-You should now be able to access http://start.kala in your browser!
-
-
-### ssh into your server, from within ~/kalastack, issue:
-```bash
-$ vagrant ssh
-```
-and spin down the box with:
-```bash
-$ vagrant halt
-```
-
-```bash
-$ vagrant ssh
-```
-
-## Working with Pantheon
-
-Kalastack makes use of the [Terminatur](https://github.com/kalamuna/terminatur) 
-which is built on top of the amazing [Terminus](https://github.com/pantheon-systems/terminus). 
-Please consult the [Terminatur Documentation](https://github.com/kalamuna/terminatur) 
-for a complete run down on how to use Kalastack with your Pantheon sites.
+Bring your server up and check it out by using [these instructions](Installation).
