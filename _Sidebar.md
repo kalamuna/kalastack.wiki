@@ -9,6 +9,7 @@
 - Using Kalastack (Basics)
   - [Starting and Stopping](Usage-Starting-and-Stopping)
   - [Update Your Host's Hosts File](Usage-Update-Your-Host-Hosts-File)
+  - [Navigating the Directories](Usage-Navigation)
   - [Adding a new Drupal Site](Usage-Adding-a-new-Drupal-Site)
   - [Importing a preexisting Drupal Site](Usage-Importing-a-preexisting-Drupal-Site)
 - Using Kalastack (More)
