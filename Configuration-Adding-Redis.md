@@ -1,3 +1,5 @@
+# NOT TESTED
+
 Sharing my notes on how to install Redis as a caching backend for local environments. May not
 
 1. Install Redis Server `$ sudo apt-get install redis-server`

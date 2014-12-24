@@ -4,7 +4,7 @@
   - [Installing on Ubuntu](Installation-Tips-for-Ubuntu-Linux)
 - Configuration
   - [Adding front end tooling](Configuration-Adding-Front-End-Tooling)
-  - [Adding Redis](Configuration-Installing-Redis)
+  - [Adding Redis](Configuration-Adding-Redis)
   - [Adding-Solr](Configuration-Adding-Solr)
 - Using Kalastack (Basics)
   - [Starting and Stopping](Usage-Starting-and-Stopping)
