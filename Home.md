@@ -1,6 +1,4 @@
-[[images/kalastack_normal.png]]
-
-Welcome to the kalastack wiki!
+[[images/kalastack_normal.png]] Welcome to the kalastack wiki!
 
 
 Kalastack is a basic LEMP stack built for Drupal. 
