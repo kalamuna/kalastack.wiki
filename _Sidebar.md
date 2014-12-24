@@ -1,7 +1,7 @@
 - [Home](Home)
 - Installation
   - [Basics](Installation)
-  - [Installing on Ubuntu](Installation-Tips-for-Ubuntu)
+  - [Installing on Ubuntu](Installation-Tips-for-Ubuntu-Linux)
 - Configuration
   - [Adding front end tooling](Configuration:-Adding-Front-End-Tooling)
   - [Adding Redis](Configuration:-Installing-Redis)
