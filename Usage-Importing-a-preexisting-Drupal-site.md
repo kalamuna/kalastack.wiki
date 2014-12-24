@@ -1,21 +1,13 @@
-I wanted to take a site that I was doing local dev on in a traditional lamp stack and move it to kalastack. This may have been self evident to some, but it wasn't to me so hopefully it helps somebody.
+I wanted to take a site that I was doing local dev on in a traditional lamp stack 
+and move it to kalastack. 
+This may have been self evident to some, but it wasn't to me so hopefully it helps somebody.
 
 ## Setting up a "blank" site
 
-Create a new site using terminatur. From the command line once you `ssh` into the with stack.
+Follow the instructions in [Adding a new Drupal site](Usage-Adding-a-new-Drupal-site) to create an initial site.
 
-```bash
-cd /var/www
-drush newsite playbox --profile=drupal7   
-```
-
-Then on your host machine you will want to add the following hosts entry to `/etc/hosts`
-
-```bash
-sudo echo "playbox.kala 1.3.3.7" >> /etc/hosts
-```
-
-This will set up your `vhosts` and `db` credentials but you will still need to grab your sites code, database and file assets. 
+This will set up your `vhosts` and `db` credentials but you will still need to grab 
+your sites code, database and file assets. 
 
 On Kalabox this all is also achieved by using the GREEN add icon on the dashboard.
 

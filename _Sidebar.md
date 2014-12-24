@@ -9,7 +9,7 @@
 - Using Kalastack (Basics)
   - [Starting and Stopping](Usage-Starting-and-Stopping)
   - [Update Your Host's Hosts File](Usage-Update-Your-Host-Hosts-File)
-  - [Importing a preexisting Drupal Site](Usage-Import-Existing-Drupal-Site)
+  - [Importing a preexisting Drupal Site](Usage-Importing-a-preexisting-Drupal-Site)
   - [Adding a new Drupal Site](Usage-Adding-a-new-Drupal-Site)
 - Using Kalastack (More)
   - [Working with Pantheon](Usage-Working-with-Pantheon)
