@@ -25,32 +25,6 @@ then [enable vagrant's debugger](http://docs.vagrantup.com/v2/debugging.html) on
 $ VAGRANT_LOG=info vagrant up
 ```
 
-##Start/Stop
-
-Don't start the box in VirtualBox, but instead, from within the Kalastack codebase use the command line to spin up the stack:
-```bash
-$ vagrant up
-```
-and log in via:
-```bash
-$ vagrant ssh 
-```
-and spin down the box with:
-```bash
-$ vagrant halt
-```
-and restart:
-```bash
-$ vagrant reload # This is not recommended at this time you should probably do this instead:
-$ vagrant halt
-$ vagrant up
-```
-
-##Pantheon integration
-
-If you don't know anything about SSH keys you are in luck! Kalastack now runs the [Terminatur](https://github.com/kalamuna/terminatur) which makes it really to set up and use SSH keys with Pantheon.
-Please consult the [Terminatur Documentation](https://github.com/kalamuna/terminatur) for instructions.
-
 ##Developing with Kalastack
 run latest installer
 Fork the github project and check it out locally.

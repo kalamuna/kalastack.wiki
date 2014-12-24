@@ -1,4 +1,10 @@
-Currently, Kalastack doesn't come with front end tooling like `grunt`, `bower`, `sass`, `compass` and `yo` installed by default as it would add significantly extra to download even for those who don't use it. If you want to utilize these things on your box, navigate to your Kalastack directory in the command prompt and follow these steps:
+Currently, Kalastack doesn't come with front end tooling like 
+`grunt`, `bower`, `sass`, `compass` and `yo` 
+installed by default as it would add significantly 
+extra time to download even for those who don't use it. 
+If you want to utilize these things on your box, 
+navigate to your Kalastack directory in the command prompt and 
+follow these steps:
 
 ###Installing The Goods
 Halt the box if its running:

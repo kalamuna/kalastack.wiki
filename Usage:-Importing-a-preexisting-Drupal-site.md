@@ -49,5 +49,10 @@ Download an archive of the files of your `sites/default/files` directory such as
 
 Extract that archive into your NFS share on your host machine at $HOME/kalabox/www/playbox/sites/default/files.
 
+## Update your host's hosts file
+
+Remember that Kalastack does not update your host computer's hosts file.
+See [Updating your host computer's hosts file](Usage:-Update-your-Host-Hosts-File)
+
 ## Check out your awesome vagrant based local dev site
 Go to http://playbox.kala/ and voila
