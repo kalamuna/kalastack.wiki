@@ -31,20 +31,25 @@ Kalastack shares code on your host, usually at `$HOME/kalabox/www` which is usua
 
 ## Import your database
 
-You will want to grab a SQL dump of your database such as [this one(http://files.kalamuna.com/playbox_database.sql.gz)and import it into your MySQL database. This is easily done through the phymyadmin GUI by going to http://php.kala. You will see a database called `playbox_kala`. You will want to remove everything in it but **take care not to delete the actual database**. You can then do an import with your archive using the tab of the same name. 
+You will want to grab a SQL dump of your database such as [this one](http://files.kalamuna.com/playbox_database.sql.gz) and import it into your MySQL database. 
+This is easily done through the phymyadmin GUI by going to http://php.kala. 
+You will see a database called `playbox_kala`. 
+You will want to remove everything in it but **take care not to delete the actual database**. 
+You can then do an import with your archive using the tab of the same name. 
 
 _if you run into issues with upload size, edit_ `/etc/nginx/sites-available/phpmyadmin`
 
 ## Import your static files
 
-Download an archive of the files of your `sites/default/files` directory such as this [one](http://files.kalamuna.com/playbox_files.tar.gz).
+Download an archive of the files of your `sites/default/files` directory such as 
+[this one](http://files.kalamuna.com/playbox_files.tar.gz).
 
 Extract that archive into your NFS share on your host machine at $HOME/kalabox/www/playbox/sites/default/files.
 
 ## Update your host's hosts file
 
 Remember that Kalastack does not update your host computer's hosts file.
-See [Updating your host computer's hosts file](Usage:-Update-your-Host-Hosts-File)
+See [Updating your host computer's hosts file](Usage-Update-your-Host-Hosts-File)
 
 ## Check out your awesome vagrant based local dev site
 Go to http://playbox.kala/ and voila
