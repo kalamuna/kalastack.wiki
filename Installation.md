@@ -55,4 +55,4 @@ Please contact us on whether this works or doesn't.
 
 ## Post Install Checks
 
-Bring your server up and check it out by using [these instructions](Usage:-Starting-and-Stopping).
+Bring your server up and check it out by using [these instructions](Usage-Starting-and-Stopping).
