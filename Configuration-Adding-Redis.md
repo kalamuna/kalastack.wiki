@@ -5,14 +5,12 @@ Sharing my notes on how to install Redis as a caching backend for local environm
 1. Install Redis Server <br />`$ sudo apt-get install redis-server`
 2. Install the [phpredis](https://github.com/nicolasff/phpredis) library.
 3. To target your local environment variables, create a unique environment variable:
-`$ sudo nano /etc/nginx/fastcgi_params`
-
-```
+````bash
+$ sudo nano /etc/nginx/fastcgi_params
 ...
 # Set redis on
 fastcgi_param REDIS on;
-
-```
+````
 4. Within the site's settings.php you can now configure settings without effecting another environment. Please make sure to read the [README.txt](http://cgit.drupalcode.org/redis/tree/README.txt) in the redis module and make sure the redis module is enabled _after_ you restart kalastack.
 
 ```php
