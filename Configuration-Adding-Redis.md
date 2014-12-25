@@ -2,7 +2,7 @@
 
 Sharing my notes on how to install Redis as a caching backend for local environments. May not
 
-1. Install Redis Server `$ sudo apt-get install redis-server`
+1. Install Redis Server <br />`$ sudo apt-get install redis-server`
 2. Install the [phpredis](https://github.com/nicolasff/phpredis) library.
 3. To target your local environment variables, create a unique environment variable:
 `$ sudo nano /etc/nginx/fastcgi_params`
