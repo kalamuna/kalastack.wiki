@@ -1,1 +1,1 @@
-[[kalabox system architecture diagram|images/kalabox-system-architecture.png]]
+[[images/kalabox-system-architecture.png]]
